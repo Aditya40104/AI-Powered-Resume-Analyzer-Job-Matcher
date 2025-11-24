@@ -1,0 +1,34 @@
+{
+  "sample_jobs": [
+    {
+      "id": 1,
+      "title": "Senior Software Engineer",
+      "company": "Tech Corp",
+      "description": "We are seeking a Senior Software Engineer to join our engineering team. The ideal candidate will have 5+ years of experience in software development with strong proficiency in Python, Java, or C++. You will be responsible for designing, developing, and maintaining scalable applications.\n\nKey Responsibilities:\n- Design and implement new features for our cloud-based platform\n- Write clean, maintainable, and efficient code\n- Collaborate with cross-functional teams\n- Mentor junior developers\n- Participate in code reviews and architectural discussions\n\nRequired Qualifications:\n- Bachelor's degree in Computer Science or related field\n- 5+ years of professional software development experience\n- Strong proficiency in Python, Java, or C++\n- Experience with SQL and NoSQL databases\n- Understanding of RESTful APIs and microservices architecture\n- Experience with cloud platforms (AWS, Azure, or GCP)\n- Strong problem-solving and analytical skills\n\nPreferred Qualifications:\n- Master's degree in Computer Science\n- Experience with Docker and Kubernetes\n- Knowledge of CI/CD pipelines\n- Contributions to open-source projects\n- Experience with Agile/Scrum methodologies"
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "company": "Analytics Inc",
+      "description": "We're looking for a talented Data Scientist to help us turn data into actionable insights. You'll work with large datasets, build predictive models, and collaborate with business stakeholders to drive data-driven decisions.\n\nKey Responsibilities:\n- Develop and implement machine learning models\n- Analyze complex datasets to identify trends and patterns\n- Create data visualizations and dashboards\n- Collaborate with engineering teams to deploy models to production\n- Present findings to both technical and non-technical audiences\n\nRequired Qualifications:\n- Master's degree in Data Science, Statistics, Computer Science, or related field\n- 3+ years of experience in data science or analytics role\n- Strong proficiency in Python and R\n- Experience with machine learning libraries (scikit-learn, TensorFlow, PyTorch)\n- Solid understanding of statistical analysis and hypothesis testing\n- Experience with SQL and data manipulation\n- Strong communication and presentation skills\n\nPreferred Qualifications:\n- PhD in quantitative field\n- Experience with big data technologies (Spark, Hadoop)\n- Knowledge of deep learning and neural networks\n- Experience with A/B testing and experimentation\n- Published research or Kaggle competitions participation"
+    },
+    {
+      "id": 3,
+      "title": "Product Manager",
+      "company": "Innovation Labs",
+      "description": "We're seeking an experienced Product Manager to lead the development of our next-generation products. You'll define product strategy, work with engineering and design teams, and ensure we're building products that delight our customers.\n\nKey Responsibilities:\n- Define product vision and roadmap\n- Gather and prioritize product requirements from stakeholders\n- Work closely with engineering, design, and marketing teams\n- Conduct market research and competitive analysis\n- Define and track key product metrics\n- Lead product launches and go-to-market strategies\n\nRequired Qualifications:\n- Bachelor's degree in Business, Computer Science, or related field\n- 4+ years of product management experience\n- Strong analytical and problem-solving skills\n- Excellent communication and presentation abilities\n- Experience with Agile development methodologies\n- Understanding of UX/UI principles\n- Data-driven decision-making approach\n\nPreferred Qualifications:\n- MBA or technical Master's degree\n- Experience in SaaS or B2B products\n- Technical background or engineering experience\n- Experience with product analytics tools (Mixpanel, Amplitude)\n- Previous startup experience"
+    },
+    {
+      "id": 4,
+      "title": "Full Stack Developer",
+      "company": "Digital Solutions",
+      "description": "Join our team as a Full Stack Developer and work on exciting web applications. You'll be involved in both frontend and backend development, building responsive and scalable applications.\n\nKey Responsibilities:\n- Develop frontend interfaces using React, Vue, or Angular\n- Build backend APIs using Node.js, Python, or Java\n- Design and implement database schemas\n- Write unit and integration tests\n- Optimize application performance\n- Collaborate with designers and product managers\n\nRequired Qualifications:\n- Bachelor's degree in Computer Science or equivalent experience\n- 3+ years of full stack development experience\n- Proficiency in JavaScript/TypeScript\n- Experience with modern frontend frameworks (React, Vue, Angular)\n- Backend development experience (Node.js, Python, Java)\n- Understanding of RESTful API design\n- Experience with Git and version control\n- Knowledge of responsive web design\n\nPreferred Qualifications:\n- Experience with Next.js or similar frameworks\n- Knowledge of GraphQL\n- Experience with serverless architecture\n- DevOps experience (Docker, CI/CD)\n- Understanding of web security best practices"
+    },
+    {
+      "id": 5,
+      "title": "DevOps Engineer",
+      "company": "Cloud Systems",
+      "description": "We're looking for a DevOps Engineer to help us build and maintain our cloud infrastructure. You'll automate deployments, improve system reliability, and work closely with development teams.\n\nKey Responsibilities:\n- Design and implement CI/CD pipelines\n- Manage cloud infrastructure (AWS, Azure, GCP)\n- Automate deployment and configuration processes\n- Monitor system performance and reliability\n- Implement security best practices\n- Troubleshoot production issues\n\nRequired Qualifications:\n- Bachelor's degree in Computer Science or related field\n- 3+ years of DevOps or system administration experience\n- Strong experience with Linux/Unix systems\n- Proficiency in scripting (Python, Bash, or PowerShell)\n- Experience with containerization (Docker, Kubernetes)\n- Knowledge of infrastructure as code (Terraform, CloudFormation)\n- Understanding of networking and security principles\n\nPreferred Qualifications:\n- AWS/Azure/GCP certification\n- Experience with monitoring tools (Prometheus, Grafana, ELK)\n- Knowledge of configuration management (Ansible, Chef, Puppet)\n- Experience with service mesh technologies\n- Understanding of GitOps practices"
+    }
+  ]
+}
