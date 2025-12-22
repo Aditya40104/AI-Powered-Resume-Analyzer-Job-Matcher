@@ -27,7 +27,7 @@ class ATSChecker:
         self.api_key = api_key or os.getenv("GROQ_API_KEY")
         
         self.llm = ChatGroq(
-            model="llama-3.1-70b-versatile",
+            model="llama-3.3-70b-versatile",
             groq_api_key=self.api_key,
             temperature=0.2,
             max_tokens=2048

@@ -28,7 +28,7 @@ class ResumeAnalyzer:
         
         # Initialize Groq LLM with Llama 3
         self.llm = ChatGroq(
-            model="llama-3.1-70b-versatile",
+            model="llama-3.3-70b-versatile",
             groq_api_key=self.api_key,
             temperature=0.3,
             max_tokens=2048
