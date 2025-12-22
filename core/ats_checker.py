@@ -6,7 +6,7 @@ Evaluates resume ATS compatibility and provides optimization suggestions
 import os
 import re
 from typing import Dict, List, Tuple
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
 from langchain_core.runnables import RunnableSequence
 from dotenv import load_dotenv
@@ -22,14 +22,15 @@ class ATSChecker:
         Initialize ATS Checker
         
         Args:
-            api_key: Google API key (optional)
+            api_key: Groq API key (optional)
         """
-        self.api_key = api_key or os.getenv("GOOGLE_API_KEY")
+        self.api_key = api_key or os.getenv("GROQ_API_KEY")
         
-        self.llm = ChatGoogleGenerativeAI(
-            model="gemini-2.0-flash",
-            google_api_key=self.api_key,
-            temperature=0.2
+        self.llm = ChatGroq(
+            model="llama-3.1-70b-versatile",
+            groq_api_key=self.api_key,
+            temperature=0.2,
+            max_tokens=2048
         )
         
         # ATS-friendly keywords by category

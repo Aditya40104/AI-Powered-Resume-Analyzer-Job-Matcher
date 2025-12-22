@@ -114,7 +114,7 @@ def main():
     display_header()
     
     # Get API key from environment
-    api_key = os.getenv("GOOGLE_API_KEY")
+    api_key = os.getenv("GROQ_API_KEY")
     
     # Sidebar
     with st.sidebar:
